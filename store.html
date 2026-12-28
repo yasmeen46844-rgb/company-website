@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Company Store </title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/store.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            software Company
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="store.html">Store</a>
+            <a href="legal.html">Privacy Policy</a>
+        </nav>
+        <button type="button" aria-label="Shopping cart">
+            cart<span id="cart-count">0</span></button>
+        <label for="search"> Search Products: </label>
+        <input type="search" id="search" placeholder="search...">
+        <label for="category">Category :</label>
+        <select id="category">
+            <option value="all">all</option>
+        </select>
+        <label for="sort">Sort by price:</label>
+        <select id="sort">
+            <option value="low-high">Price:Low to High</option>
+            <option value="High-low">Price:High to Low</option>
+        </select>
+
+        <button type="button">Grid</button>
+        <button type="button">List</button>
+    </header>
+    <main>
+        <section id="products"></section>
+        <nav id="pagination"></nav>
+        <dialog id="product-dialog"></dialog>
+        <dialog id="cart-dialog"></dialog>
+    </main>
+
+
+    <footer class="site-footer">
+        <nav aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="store.html">Store</a>
+            <a href="legal.html#privacy">Privacy Policy</a>
+            <a href="legal.html#terms">Terms and Conditions</a>
+        </nav>
+        <p>© 2026 Your Company</p>
+    </footer>
+
+</body>
+
+</html>

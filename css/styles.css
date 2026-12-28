@@ -1,0 +1,89 @@
+:root {
+    --color-bg: #ffffff;
+    --color-text: #111827;
+    --color-primary: #2563eb;
+    --space: 16px;
+    --radius: 8px;
+}
+
+[data-theme="dark"] {
+    --color-bg: #111827;
+    --color-text: #f9fafb;
+    --color-primary: #60a5fa;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space);
+
+}
+
+#products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space);
+}
+
+.project-card {
+    transition: transform 200ms ease;
+}
+
+.project-card:hover,
+.project-card :focus-visible {
+    transform: translateY(-4px);
+}
+
+
+#search:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.project-card:focus-visible {
+    outline: 2px solid var(--color-primary);
+
+}
+
+header,
+main,
+footer {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button,
+input,
+select {
+    min-height: 44px;
+}
+
+@media(min-width:768px) {
+
+    .projects,
+    #projects {
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+    }
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    transition: transform 250ms ease;
+}
+
+.site-header.is-hidden {
+    transform: translateY(-100%);
+}
